@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
         speed: 800,
         allowTouchMove: true,
         pagination: {
-            el: '.hero__slider-pagination',
+            el: '.hero__pagination',
             clickable: true,
         },
         on: {
@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
         slides.forEach((slide, index) => {
             if (index > activeIndex) {
                 const relativeIndex = index - activeIndex;
-                const offset = relativeIndex * -920;
+                const offset = relativeIndex * -80;
                 slide.style.transform = `translateX(${offset}px)`;
                 slide.style.zIndex = -index;
             } else {
