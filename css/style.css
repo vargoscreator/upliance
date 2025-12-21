@@ -96,6 +96,7 @@ html,body{
     padding: 0 16px;
     margin: 0 auto;
 }
+.service__content > a,
 .about__content > a,
 .btn-3,
 .btn-2,
@@ -161,6 +162,7 @@ button{
 .btn-2:hover::before{
     opacity: 1;
 }
+.service__content > a,
 .about__content > a,
 .btn-3{
     background: linear-gradient(307deg, #500090 19.39%, #F623B1 49.05%, #FCD000 79.93%);
@@ -174,6 +176,7 @@ button{
     z-index: 1;
     overflow: hidden;
 }
+.service__content > a::before,
 .about__content > a::before,
 .btn-3::before{
     content: '';
@@ -184,10 +187,12 @@ button{
     transition: all .2s ease;
     opacity: 0;
 }
+.service__content > a:hover::before,
 .about__content > a:hover::before,
 .btn-3:hover::before{
     opacity: 1;
 }
+.service__content > a:active,
 .about__content > a:active,
 .btn:active,
 .btn-2:active,
@@ -259,6 +264,7 @@ label{
         padding: 10px 30px;
         min-height: 44px;
     }
+    .service__content > a,
     .about__content > a,
     .btn-3{
         padding: 10px 20px;
@@ -788,9 +794,10 @@ main.main{
 mark{
     color: #FCD000;
 }
+.service__content h2,
 .about__content h2,
 .title{
-    font-family: "Popins", sans-serif;
+    font-family: "Poppins", sans-serif;
     color: #0A053B;
     font-size: 40px;
     font-style: normal;
@@ -1028,6 +1035,7 @@ mark{
         margin-top: 15px;
         max-width: 100%;
     }
+    .service__content h2,
     .about__content h2,
     .title {
         font-size: 30px;
@@ -2692,19 +2700,21 @@ a.contacts__link-descr:hover{
     width: 100%;
     max-width: 702px;
 }
-.service__descr{
-    margin-top: 30px;
+.service__content h2{
+    margin-bottom: 30px;
+}
+.service__content p{
     max-width: 676px;
 }
-.service__descr,
-.service__list li{
+.service__content p,
+.service__content ul li{
     font-family: 'Gilroy', sans-serif;
     font-size: 16px;
     font-weight: 400;
     line-height: 140%; /* 22.4px */
     letter-spacing: 0.32px;
 }
-.service__name{
+.service__content h4{
     margin: 20px 0 10px;
     color: #0A053B;
     font-size: 24px;
@@ -2712,16 +2722,16 @@ a.contacts__link-descr:hover{
     line-height: 120%; /* 28.8px */
     letter-spacing: 0.24px;
 }
-.service__list{
+.service__content ul{
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
-.service__list li{
+.service__content ul li{
     position: relative;
     padding-left: 26px;
 }
-.service__list li::before{
+.service__content ul li::before{
     content: '';
     position: absolute;
     top: 3px;
@@ -2730,7 +2740,7 @@ a.contacts__link-descr:hover{
     height: 12px;
     background-color: #FCD000;
 }
-.service__btn{
+.service__content > a{
     margin-top: 40px;
 }
 .service__image{
@@ -2782,7 +2792,7 @@ a.contacts__link-descr:hover{
         height: 430px;
         margin: 40px auto;
     }
-    .service__descr{
+    .service__content p{
         max-width: 100%;
     }
 }
@@ -2813,7 +2823,7 @@ a.contacts__link-descr:hover{
         width: 202px;
         height: 143px;
     }
-    .service__descr, .service__list li {
+    .service__content p, .service__content ul li {
         font-size: 14px;
         letter-spacing: 0.28px;
     }
